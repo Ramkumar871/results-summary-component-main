@@ -1,0 +1,191 @@
+body{
+    background-color:  hsl(221, 100%, 96%);
+}
+.middle{
+    display: flex;
+    width: 15cm;
+    height: 10cm;
+    position: relative;
+    left: 30%;
+    top: 2.5cm;
+    border-radius: 10px blue;
+}
+.left{
+    
+    width:7cm;
+    border-radius: 20px;
+    background: linear-gradient(to bottom, hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+    z-index: 1;
+
+}
+.right{
+    border: 0px solid rgb(26, 26, 23);
+    width: 8cm;
+    position: relative;
+    right: 1cm;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: hsl(0, 0%, 100%);
+}
+#l2{
+    width: 4cm;
+    height: 4cm;
+    border-radius: 100px;
+    background: linear-gradient(to bottom, hsla(256, 72%, 46%, 1),hsla(241, 72%, 46%, 0));
+    position: relative;
+    left: 1.3cm;
+    top: 1.5cm;
+}
+#l1{
+    font-family: 'Hanken Grotesk';
+    color: hsl(221, 100%, 96%);
+    position: relative;
+    left: 2.3cm;
+    top: 1cm;
+    opacity: 80%;
+}
+#l21{
+    font-size: 3rem;
+    font-weight: 900;
+    font-family: 'Hanken Grotesk';
+    color:  hsl(0, 0%, 100%);
+    position: relative;
+    left: 1.3cm;
+    top: 1cm;
+}
+#l22{
+    color: hsl(221, 100%, 96%);
+    font-family: 'Hanken Grotesk';
+    position: relative;
+    left: 1.55cm;
+    top: 0.7cm;
+    font-weight: 500;
+    opacity: 50%;
+    font-size: 12px;
+}
+#l3{
+    position: relative;
+    top: 3cm;
+    left: 0.3cm;
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: hsl(0, 0%, 100%);
+    
+}
+#l4>pre{
+    color: hsl(221, 100%, 96%);
+    opacity: 70%;
+    position: relative;
+    right: 2.8cm;
+    top: 3cm;
+}
+#r1{
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    position: relative;
+    left: 1.7cm;
+    top: 0.7cm;
+}
+#r2{
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5cm;
+}
+#r2>button{
+    height: 1cm;
+    width: 5.5cm;
+    position: relative;
+    left: 1.75cm;
+    top: 1cm;
+    border-radius: 7px;
+    border: 0px ;
+}
+#r21{
+    position: relative;
+    right: 0.7cm;
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    color: hsl(0, 100%, 67%);
+}
+#r22{
+    position: relative;
+    right: 0.7cm;
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    color: hsl(39, 100%, 56%);
+}
+#r23{
+    position: relative;
+    right: 0.85cm;
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    color:  hsl(166, 100%, 37%);
+}
+#r24{
+    position: relative;
+    right: 0.85cm;
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    color: hsl(234, 85%, 45%);
+}
+#r211{
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    position: relative;
+    left: 1cm;
+}
+#r2111{
+    background-color: hsl(0, 100%, 98%);
+}
+#r2211{
+    background-color:  hsl(36, 71%, 96%);
+}
+#r2311{
+    background-color:  hsl(165, 27%, 94%);
+}
+#r2411{
+    background-color:  hsl(233, 39%, 95%);
+}
+#r231{
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    position: relative;
+    left: 1.1cm;
+}
+#i1{
+    position: relative;
+    left: 17.8cm;
+    bottom: 5.7cm;
+} 
+#i2{
+    position: relative;
+    left: 17.2cm;
+    bottom: 4.2cm;
+}
+#i3{
+    position: relative;
+    left: 16.6cm;
+    bottom: 2.7cm;
+}
+#i4{
+    position: relative;
+    left: 16cm;
+    bottom: 1.2cm;
+}
+#r25{
+    opacity: 50%;
+}
+button#r2511{
+    font-family: 'Hanken Grotesk';
+    font-weight: 800;
+    border-radius: 40px;
+    position: relative;
+    top: 1.5cm;
+    background-color:  hsl(224, 30%, 27%);
+    color: hsl(221, 100%, 96%);
+}
+#r2511:hover{
+    background:linear-gradient(to bottom,hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+    cursor: pointer;
+}
